@@ -1,0 +1,8 @@
+LEVEL 0 --> LEVEL 1:
+After connecting usign ssh give the command: ls
+
+there is a file called readme (which contains password for the next level ) to read it
+
+command : cat readme
+
+flag : ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
